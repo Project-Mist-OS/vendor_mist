@@ -414,7 +414,7 @@ else:
             print("Done")
             sys.exit()
 # Fallback: Check official devices JSON
-url = "https://raw.githubusercontent.com/MistOS-Devices/official_devices/refs/heads/16/buildDevices.json"
+url = "https://raw.githubusercontent.com/MistOS-Devices/official_devices/refs/heads/17/buildDevices.json"
 
 try:
     req = urllib.request.Request(url)
